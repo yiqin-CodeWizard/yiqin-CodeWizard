@@ -37,13 +37,13 @@
 
 <h2><a name="lightbulb"></a><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="media/studio/section-light-zh-phone.png"><img src="media/studio/section-light-zh-wide.png" width="100%" align="top" alt="Lightbulb"></picture></h2>
 
-<a href="https://github.com/yiqin-CodeWizard/lightbulb-demo/blob/main/media/lightbulb.mp4"><img align="right" width="115" src="media/lightbulb.jpg" alt="点击播放 Lightbulb 墙面投影实拍"></a>
+<a href="https://github.com/yiqin-CodeWizard/lightbulb-demo#demo"><img align="right" width="115" src="media/lightbulb.jpg" alt="点击播放 Lightbulb 墙面投影实拍"></a>
 
 **我对未来人机交互的探索**
 
 我把菜谱投到墙上，挥一下手，菜谱旁边的计时器就开始倒数。这个原型的灵感来自前苹果设计师 Guillaume Ardaud 的 [The Lightbulb Computer](https://lightbulbcomputer.com/)。
 
-[看 44 秒实拍](https://github.com/yiqin-CodeWizard/lightbulb-demo/blob/main/media/lightbulb.mp4) · [查看项目说明](https://github.com/yiqin-CodeWizard/lightbulb-demo)
+[看 44 秒实拍](https://github.com/yiqin-CodeWizard/lightbulb-demo#demo) · [查看项目说明](https://github.com/yiqin-CodeWizard/lightbulb-demo)
 
 下一步，我打算装上**双目摄像头**，让系统分清手指是悬在墙前，还是轻轻碰到了墙。
 

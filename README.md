@@ -35,13 +35,13 @@ My work in venture capital and private equity led me to build three AI Skills fo
 
 <h2><a name="lightbulb"></a><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 970px)" srcset="media/studio/section-light-en-phone.png"><img src="media/studio/section-light-en-wide.png" width="100%" align="top" alt="Lightbulb"></picture></h2>
 
-<a href="https://github.com/yiqin-CodeWizard/lightbulb-demo/blob/main/media/lightbulb.mp4"><img align="right" width="115" src="media/lightbulb.jpg" alt="Play the Lightbulb wall projection demo"></a>
+<a href="https://github.com/yiqin-CodeWizard/lightbulb-demo#demo"><img align="right" width="115" src="media/lightbulb.jpg" alt="Play the Lightbulb wall projection demo"></a>
 
 **Exploring the future of human–computer interaction**
 
 In my prototype, a gesture starts a timer beside a recipe projected on the wall. I drew inspiration from [The Lightbulb Computer](https://lightbulbcomputer.com/) by Guillaume Ardaud, a French-American designer who worked at Apple.
 
-[Watch my 44-second demo](https://github.com/yiqin-CodeWizard/lightbulb-demo/blob/main/media/lightbulb.mp4) · [Read the project notes](https://github.com/yiqin-CodeWizard/lightbulb-demo)
+[Watch my 44-second demo](https://github.com/yiqin-CodeWizard/lightbulb-demo#demo) · [Read the project notes](https://github.com/yiqin-CodeWizard/lightbulb-demo)
 
 Next, I’ll use a **stereo camera** to tell a tap from a hover.
 
